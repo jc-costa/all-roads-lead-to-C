@@ -1,3 +1,6 @@
+# Local build artifacts
+/.vscode
+
 # Prerequisites
 *.d
 
